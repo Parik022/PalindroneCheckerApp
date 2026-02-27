@@ -1,5 +1,6 @@
 public class PalindroneCheckerApp {
-    public static void main(Stribg[] args){
-        System.out.println("Welocme to Palindrome Checker App Management System")
+    public static void main(String[] args){
+        System.out.println("Welocme to Palindrome Checker App Management System");
+        System.out.println("UC2 feature added");
     }
 }
